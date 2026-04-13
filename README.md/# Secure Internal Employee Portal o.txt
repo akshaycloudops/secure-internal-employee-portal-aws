@@ -1,0 +1,36 @@
+# Secure Internal Employee Portal on AWS
+
+This project is a secure internal employee portal deployed on AWS.
+
+## Architecture
+- Application Load Balancer (ALB)
+- EC2 running Node.js app
+- RDS MySQL database
+- VPC with private/public subnets
+- Security Groups
+- AWS Systems Manager Parameter Store
+
+## Features
+- Submit support tickets
+- View submitted tickets
+- Secure database connectivity
+- Environment values stored in Parameter Store
+
+## Services Used
+- Amazon EC2
+- Amazon RDS
+- Application Load Balancer
+- Amazon VPC
+- AWS Systems Manager
+- IAM
+
+## Project Flow
+User -> ALB -> EC2 App -> RDS
+
+## Security
+- EC2 app traffic allowed only from ALB
+- RDS access allowed only from EC2
+- Database values stored securely in Parameter Store
+
+## Outcome
+Built a secure AWS-hosted internal web application using EC2, RDS, ALB, and VPC networking.
